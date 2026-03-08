@@ -1,0 +1,15 @@
+workspace: metaflow
+
+channels:
+  - id: C04A8SL2NNE
+    name: general
+  - id: C07KRFQ3PBZ
+    name: memes
+  - id: C09BN4T12XY
+    name: support
+
+dms:
+  - id: D05HJ7QRMVZ
+    name: dm-alice
+  - id: C0AH83YSDK6
+    name: mpdm-alice--bob--carol-1

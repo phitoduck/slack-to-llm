@@ -1,0 +1,29 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Slack data (sensitive)
+archive/
+export/
+toon/
+
+# slackdump binary
+bin/
+
+# Node dependencies
+node_modules/
+
+# Generated reports
+pdf-export/reports/
+
+*cache*
+channels.yaml
+channel*txt
+*DS_*
